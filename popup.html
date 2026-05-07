@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        width: 280px;
+        padding: 16px;
+        font-family: sans-serif;
+      }
+      button {
+        width: 100%;
+        padding: 10px;
+        margin: 6px 0;
+        cursor: pointer;
+        border-radius: 6px;
+        border: none;
+        font-size: 14px;
+      }
+      #exportCSV {
+        background: #25d366;
+        color: white;
+      }
+      #exportJSON {
+        background: #128c7e;
+        color: white;
+      }
+      #status {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <h3 style="margin-top: 0">📋 WA Contacts Exporter</h3>
+    <button id="exportCSV">Exportar CSV</button>
+    <button id="exportJSON">Exportar JSON</button>
+    <div id="status"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
